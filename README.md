@@ -7,4 +7,4 @@
 * Research Repository: [CareLine Phase 1 – Research Repository](https://docs.google.com/document/d/1MOlPKtbyGhru5fWlx-RyW6rOKmcZW5cOOSrf-a6gtjM/edit?tab=t.0)
 
 ### Register & Paper Forms Study (Calc Sheet)
-* Calculation Sheet: [Calc Sheet (4-Week Register & Paper Forms)](https://docs.google.com/document/d/1MOlPKtbyGhru5fWlx-RyW6rOKmcZW5cOOSrf-a6gtjM/edit?tab=t.jlob8klh73f4)
+* Calculation Sheet: [Calc Sheet (4-Week Register & Paper Forms)](https://docs.google.com/document/d/1MOlPKtbyGhru5fWlx-RyW6rOKmcZW5cOOSrf-a6gtjM/edit?tab=t.jlob8klh73f4 )
