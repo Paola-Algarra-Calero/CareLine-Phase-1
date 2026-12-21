@@ -23,7 +23,6 @@
 | :--- | :--- | :--- |
 | Booking | Phone line unreachable / slow WhatsApp / no written confirmation | `P01` ("I called reception to cancel or reschedule, but the line was busy, then it rang out.") · `Calc Sheet-.xlsx` (5,259 bookings) |
 | Pre-visit | No reminders / unclear reschedule or cancellation rules | `P02` ("One message the evening before is enough") · `Calc Sheet-.xlsx` (197 cancels) |
-| Check-in | Manual desk check-in / crowded front desk / repeated forms | `P05` ("Most of the day is me switching between those three things."
-) · `Calc Sheet-.xlsx` (75 excluded rows) |
+| Check-in | Manual desk check-in / crowded front desk / repeated forms | `P05` ("Most of the day is me switching between those three things.") · `Calc Sheet-.xlsx` (75 excluded rows) |
 | Waiting | Long unexplained wait / no token or live queue updates / doctor delays | `P01` ("If the message had said 'Doctor is 45 minutes behind,' I might have still made it.") |
 | Outcome / Follow-up | No-shows, no follow-up, fear of punitive fees | `P03` ("What bothers me is that I don't know the rules. Is there a cancellation fee?") · `Calc Sheet-.xlsx` (1,156 no-shows) |
