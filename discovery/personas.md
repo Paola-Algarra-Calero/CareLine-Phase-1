@@ -1,5 +1,7 @@
 # CareLine Phase 1 – Personas & Journey Map
 
+https://www.figma.com/design/dvkuWu260zlfcDWYXiPiqD/CareLine-Phase-1-v1.0?node-id=0-1&t=uzwHgBvWDLbYHWJ1-1 
+
 ## Persona 1: Patient (Synthesizing P01–P04)
 - **Age groups:** 18–44 and 45+ (`interviews/interview-log.md`)
 - **Channel context:** 4,439 PHONE + 820 WHATSAPP = 5,259 bookings; 3,989 WALK-IN (`Calc Sheet-.xlsx`)
