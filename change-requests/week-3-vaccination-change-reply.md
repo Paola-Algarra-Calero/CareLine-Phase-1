@@ -38,3 +38,18 @@
 ### Main Risk
 - **Schedule & Quality Risk to Release 1.0 (Due 25 December 2026):** Adding multi-child slot allocation and next-dose reminder logic directly into the December prototype leaves insufficient time for usability testing before final sign-off, risking broken booking flows, front-desk confusion, or missed acceptance criteria (BRD Section 12).
 - **Recommended Path:** Keep the current December prototype frozen for Release 1.0 acceptance (covering standard single-patient/family appointments and `<7-day` follow-ups) and deliver Sunday multi-child vaccination + next-dose reminders as a **Phase 1.1 fast-follow** immediately after sign-off.
+
+---
+
+## 3. Final Scope Compromise & Counter Risk (24 Dec 2026)
+
+- **Confirmed for December Prototype (Release 1.0):**
+  - Sunday vaccination session option inside the existing booking flow (not a separate app).
+  - Selector for 1 or 2 children and a static next-dose reminder screen visible **before** final confirmation.
+  - Reception day list displays a static `Vaccination` / `Follow-up dose` tag.
+  - A two-child booking renders as **two separate named lines** (sharing a booking reference) on the reception day list so staff can tell them apart.
+- **Deferred to Fast-Follow (Phase 1.1 / Post-Dec Sign-Off):**
+  - Automated next-dose interval calculations, SMS/WhatsApp dispatch, delivery receipts, and reply-based updates.
+  - Linked multi-child split check-in/re-tokening controls and medical-record dose history pulls.
+- **Reception Counter Risk (Written Record):**
+  - Even with two named lines and a static tag, peak Sunday queues can still create friction around token pairing, partial late arrivals (>15 min under Business Rule 4), and manual reconciliation at shift close until automated queue/check-in rules are validated in UAT.
