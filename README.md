@@ -13,4 +13,4 @@
 
 | Date | Change ID | Summary | Impact & Effort | Status | Details |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-24 | `CR-01` | **Week 3 Client Request (Dr. Sneha Chouhan):** Add Sunday children's vaccination sessions (for 3 clinics from January), 1–2 children per booking, and next-dose reminders inside the main booking flow. | ~4 working days; high schedule risk to Dec 25 Release 1.0 deadline. Recommended as Phase 1.1 fast-follow. | Replied (<2 working days) | [View Change Request & Reply](change-requests/week-3-vaccination-change-reply.md) |
+| 2026-12-24 | `CR-01` | **Week 3 Client Request (Dr. Sneha Chouhan):** Sunday children's vaccination option inside booking flow, 1–2 children selector, static pre-confirmation dose reminder, static tag, and **two separate named lines** on the reception day list for two-child bookings. | ~4 working days; counter risk logged (token pairing, >15-min partial arrivals, manual close). Automation & split-queue controls deferred. | Approved w/ scope trim (Written reply issued 24 Dec 2026) | [View Change Request & Reply](change-requests/week-3-vaccination-change-reply.md) |
