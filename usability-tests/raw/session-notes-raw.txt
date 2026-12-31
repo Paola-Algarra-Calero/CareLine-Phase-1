@@ -1,0 +1,122 @@
+CARELINE RELEASE 1.0 - RAW USABILITY SESSION NOTES (UNEDITED / ANONYMIZED)
+Project: CareLine-Phase-1 (LV/DEL/BRD/2026-141)
+Prior Interview Check: No (confirm T01-T02 vs P01-P02 before final sign-off)
+Tasks: Task 1 (Booking), Task 2 (Reschedule), Task 3 (Cancel), Task 4 (Arrive)
+
+==================================================
+T01 (orig. P01 - Patient Test Notes)
+==================================================
+Task 1 (booking) -> PASS
+To do: Book a slot. Find an available appointment for a clinic visit and complete the booking process until you see a confirmation.
+Notes:
+-Lee los apartados detenidamente
+- Entiende los botones
+- Navegación sencilla y rápida
+- Tarea cumplida con rapidez
+- Convencional, intuitiva y cómoda
+
+Task 2 (reschedule) -> PASS
+To do: Change or reschedule a booking. Locate an existing appointment and move it to a different date or time.
+Notes:
+- Rápido de encontrar y de entender la interface
+- Realizado en tiempo muy corto sin mucha información que procesar
+- No tan fácil de leer la iinformaciión previa, importancia menor
+
+Task 3 (cancel) -> PASS
+To do: Cancel a booking. Find an existing appointment and cancel it without getting stuck.
+Notes:
+- El mensaje de pregunta es demasiado pequeño a lo mejor, pero se entiende bien
+- Seleccionar la cita primero que quieres cancelar
+- poca interacttividad y muy rápido y sencillo.
+- Sencillo y rápida información, intuitivo
+
+Task 4 (arrive) -> PASS
+To do: Check arrival. Check in for a visit.
+Notes:
+- botones fáciles
+- navegación rápida
+- información rápida y sencilla
+- Rápido y sencillo, entendible para el usuario sin complicación
+
+==================================================
+T02 (orig. P02 - Patient Test Notes)
+==================================================
+Task 1 (booking) -> PASS
+To do: Book a slot. Find an available appointment for a clinic visit and complete the booking process until you see a confirmation.
+Notes:
+- Convencional, intuitiva y cómoda
+
+Task 2 (reschedule) -> PASS
+To do: Change or reschedule a booking. Locate an existing appointment and move it to a different date or time.
+Notes:
+- No tan fácil de leer la información previa, importancia menor
+
+Task 3 (cancel) -> PASS
+To do: Cancel a booking. Find an existing appointment and cancel it without getting stuck.
+Notes:
+- Sencillo y rápido. Intuitivo.
+
+Task 4 (arrive) -> PASS
+To do: Check arrival. Check in for a visit.
+Notes:
+- Rápido y sencillo, entendible para el usuario sin complicación
+
+==================================================
+T03 (Parent / 1-2 children Sunday vaccination context)
+==================================================
+Task 1 (booking) -> PASS
+Notes:
+- entra bien al flujo, se para un momento a revisar los datos de los dos niños antes de confirmar
+
+Task 2 (reschedule) -> PASS
+Notes:
+- localiza la cita con teléfono/OTP y cambia el tramo sin atascos
+
+Task 3 (cancel) -> FAIL
+Notes:
+- busca una lista previa para elegir qué cita cancelar y no da con ella; abandona el intento durante la prueba
+- fallo registrado en tabla: no completa la tarea sin ayuda
+
+Task 4 (arrive) -> PASS
+Notes:
+- marca llegada y ve el estado del token sin problema
+
+==================================================
+T04 (Older adult / assisted caregiver)
+==================================================
+Task 1 (booking) -> PASS
+Notes:
+- completa la reserva con etiquetas claras y confirmación visible
+
+Task 2 (reschedule) -> FAIL
+Notes:
+- le cuesta leer la jerarquía de la cita anterior y necesita ayuda directa para terminar el cambio
+- fallo registrado en tabla: requiere intervención para cerrar el flujo
+
+Task 3 (cancel) -> PASS
+Notes:
+- lee el aviso de cancelación y libera el hueco sin quedarse bloqueado
+
+Task 4 (arrive) -> PASS
+Notes:
+- hace el check-in y entiende el aviso de cola
+
+==================================================
+T05 (Front-desk / reception proxy)
+==================================================
+Task 1 (booking) -> PASS
+Notes:
+- selección de hueco y confirmación sin incidencias
+
+Task 2 (reschedule) -> PASS
+Notes:
+- mueve fecha/hora correctamente
+
+Task 3 (cancel) -> PASS
+Notes:
+- cancela rápido y comprueba el estado liberado
+
+Task 4 (arrive) -> FAIL
+Notes:
+- hace el check-in inicial pero se queda dudando en la rama de retraso >15 min / token walk-in
+- fallo registrado en tabla: no resuelve el caso límite de llegada tarde por sí solo
