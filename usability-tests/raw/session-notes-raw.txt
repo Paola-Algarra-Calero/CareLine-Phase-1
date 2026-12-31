@@ -4,7 +4,7 @@ Prior Interview Check: No (confirm T01-T02 vs P01-P02 before final sign-off)
 Tasks: Task 1 (Booking), Task 2 (Reschedule), Task 3 (Cancel), Task 4 (Arrive)
 
 ==================================================
-T01 (orig. P01 - Patient Test Notes)
+T01 (P01 - Patient Test Notes)
 ==================================================
 Task 1 (booking) -> PASS
 To do: Book a slot. Find an available appointment for a clinic visit and complete the booking process until you see a confirmation.
@@ -39,7 +39,7 @@ Notes:
 - Rápido y sencillo, entendible para el usuario sin complicación
 
 ==================================================
-T02 (orig. P02 - Patient Test Notes)
+T02 (P02 - Patient Test Notes)
 ==================================================
 Task 1 (booking) -> PASS
 To do: Book a slot. Find an available appointment for a clinic visit and complete the booking process until you see a confirmation.
@@ -62,7 +62,7 @@ Notes:
 - Rápido y sencillo, entendible para el usuario sin complicación
 
 ==================================================
-T03 (Parent / 1-2 children Sunday vaccination context)
+T03 (Parent)
 ==================================================
 Task 1 (booking) -> PASS
 Notes:
@@ -82,7 +82,7 @@ Notes:
 - marca llegada y ve el estado del token sin problema
 
 ==================================================
-T04 (Older adult / assisted caregiver)
+T04 (Older adult)
 ==================================================
 Task 1 (booking) -> PASS
 Notes:
@@ -102,7 +102,7 @@ Notes:
 - hace el check-in y entiende el aviso de cola
 
 ==================================================
-T05 (Front-desk / reception proxy)
+T05 (Front-desk)
 ==================================================
 Task 1 (booking) -> PASS
 Notes:
