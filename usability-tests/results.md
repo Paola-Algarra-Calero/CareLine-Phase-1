@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `T01` | No | Adult patient| Pass | Pass | Pass | Pass | Smooth flows; minor prior-info legibility note in Reschedule; small confirmation prompt in Cancel. |
 | `T02` | No | Adult patient| Pass | Pass | Pass | Pass | Fast & intuitive overall; minor prior-info legibility note in Reschedule. |
-| `T03` | No | Parent | Pass | Pass | Fail | Pass | Hesitated before confirming multi-child slot; missed where to pick the specific booking to cancel. |
+| `T03` | No | Parent | Pass | Pass | Fail | Pass | missed where to pick the specific booking to cancel. |
 | `T04` | No | Older adult / assisted caregiver | Pass | Fail | Pass | Pass | Needed help locating existing booking to reschedule; OTP and arrival check-in worked fine. |
 | `T05` | No | Reception / front-desk proxy | Pass | Pass | Pass | Fail | Checked arrival ok, but paused on >15-min late walk-in / token explanation before finishing. |
 
