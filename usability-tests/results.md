@@ -8,7 +8,7 @@
 | `T02` | No | Adult patient| Pass | Pass | Pass | Pass | Fast & intuitive overall; minor prior-info legibility note in Reschedule. |
 | `T03` | No | Parent | Pass | Pass | Fail | Pass | missed where to pick the specific booking to cancel. |
 | `T04` | No | Older adult / assisted caregiver | Pass | Fail | Pass | Pass | Needed help locating existing booking to reschedule; OTP and arrival check-in worked fine. |
-| `T05` | No | Reception / front-desk proxy | Pass | Pass | Pass | Fail | Checked arrival ok, but paused on >15-min late walk-in / token explanation before finishing. |
+| `T05` | No | Adult patient (first-time user) | Pass | Pass | Fail | Pass | Hesitated on Cancel because the confirmation prompt/warning looks too small and lacks visual weight compared to the cancel action. |
 
 ## Summary Metrics
 - **Task 1 (Book):** 5 / 5 Pass (100%)
@@ -44,8 +44,8 @@
 - **Task 3 (Cancel) — Pass:** Read the cancellation prompt and released the slot without getting stuck.
 - **Task 4 (Arrive) — Pass:** Checked in and understood the queue feedback.
 
-### TEST 05 — `T05` (Front-Desk)
-- **Task 1 (Book) — Pass:** Completed slot selection and confirmation smoothly.
-- **Task 2 (Reschedule) — Pass:** Moved the booking to a new date/time cleanly.
-- **Task 3 (Cancel) — Pass:** Cancelled quickly and verified the released state.
-- **Task 4 (Arrive) — Fail:** Completed initial check-in but got stuck interpreting the late-arrival (>15 min) / walk-in token branch.
+### TEST 05 — `T05` (Adult Patient)
+- **Task 1 (Book) — Pass:** Selected slot and completed confirmation smoothly.
+- **Task 2 (Reschedule) — Pass:** Found the booking and moved it to a new date/time cleanly.
+- **Task 3 (Cancel) — Fail:** Reached the cancellation screen, but hesitated and backed out because the cancellation warning/question text is too small and doesn't carry the visual importance that cancelling an appointment requires.
+- **Task 4 (Arrive) — Pass:** Checked arrival easily and understood the queue/token feedback.
